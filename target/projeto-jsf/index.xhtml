@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:f="http://xmlns.jcp.org/jsf/core"
+      xmlns:p="http://primefaces.org/ui">
+
+<h:head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Sistema de Gerenciamento de Produtos</title>
+    <h:outputStylesheet library="css" name="style.css"/>
+</h:head>
+
+<h:body>
+    <div class="container">
+        <div class="header">
+            <h1>🏪 Sistema de Gerenciamento de Produtos</h1>
+            <p>Bem-vindo ao sistema de cadastro e controle de produtos</p>
+        </div>
+
+        <div class="content">
+            <div class="card-grid">
+                <div class="card">
+                    <i class="pi pi-box" style="font-size: 3rem; color: #2196F3;"></i>
+                    <h3>Gerenciar Produtos</h3>
+                    <p>Cadastre, edite e visualize seus produtos</p>
+                    <h:form>
+                        <p:commandButton value="Acessar"
+                                         action="produtos.xhtml?faces-redirect=true"
+                                         styleClass="p-button-raised p-button-primary"
+                                         icon="pi pi-arrow-right"/>
+                    </h:form>
+                </div>
+
+                <div class="card">
+                    <i class="pi pi-chart-line" style="font-size: 3rem; color: #4CAF50;"></i>
+                    <h3>Estatísticas</h3>
+                    <p>Visualize relatórios e análises</p>
+                    <h:form>
+                        <p:commandButton value="Em Breve"
+                                         disabled="true"
+                                         styleClass="p-button-raised p-button-secondary"
+                                         icon="pi pi-lock"/>
+                    </h:form>
+                </div>
+
+                <div class="card">
+                    <i class="pi pi-cog" style="font-size: 3rem; color: #FF9800;"></i>
+                    <h3>Configurações</h3>
+                    <p>Ajuste as preferências do sistema</p>
+                    <h:form>
+                        <p:commandButton value="Em Breve"
+                                         disabled="true"
+                                         styleClass="p-button-raised p-button-secondary"
+                                         icon="pi pi-lock"/>
+                    </h:form>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>© 2025 Sistema JSF - Desenvolvido com JavaServer Faces, JPA e PostgreSQL</p>
+        </div>
+    </div>
+</h:body>
+</html>

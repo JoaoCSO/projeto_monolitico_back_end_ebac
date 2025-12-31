@@ -1,0 +1,4 @@
+com\exemplo\repository\ProdutoRepository.class
+com\exemplo\controller\ProdutoController.class
+com\exemplo\entity\Produto.class
+com\exemplo\service\ProdutoService.class
